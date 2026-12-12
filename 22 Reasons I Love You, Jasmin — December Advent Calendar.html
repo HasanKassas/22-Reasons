@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>22 Reasons I Love You, Jasmin — December 10 to 31</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #140812;
+      --bg-velvet: #2a0d18;
+      --gold-brushed: #d4af37;
+      --gold-glow: #f3d078;
+      --parchment: #fdf8f2;
+      --crimson-seal: #8b1e2f;
+      --ink-dark: #251117;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, #371222 0%, #240c18 48%, #120710 100%);
+      color: var(--parchment);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-cinzel {
+      font-family: 'Cinzel', Georgia, serif;
+    }
+
+    .font-cormorant {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Falling Golden Snow & Stardust Canvas */
+    #stardust-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Warm Fairy Lights Strand */
+    .fairy-strand {
+      position: relative;
+      width: 100%;
+      height: 32px;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .fairy-light {
+      width: 8px;
+      height: 11px;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      position: relative;
+      animation: candleGlow 2.8s infinite ease-in-out;
+    }
+
+    .fairy-light::before {
+      content: '';
+      position: absolute;
+      top: -3px;
+      left: 2px;
+      width: 4px;
+      height: 3px;
+      background: #240c13;
+      border-radius: 1px;
+    }
+
+    @keyframes candleGlow {
+      0%, 100% { opacity: 0.45; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+
+    /* Brushed Gold Foil Text */
+    .gold-foil {
+      background: linear-gradient(120deg, #d4af37 0%, #fae39c 50%, #d4af37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Door Cards */
+    .door-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(56, 17, 31, 0.92), rgba(22, 8, 16, 0.96));
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      box-shadow: 0 12px 26px -10px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    /* Unlocked Available Door */
+    .door-card.door-unlocked {
+      border-color: rgba(243, 208, 120, 0.65);
+      box-shadow: 0 12px 26px -8px rgba(0, 0, 0, 0.65), 0 0 20px rgba(212, 175, 55, 0.16);
+    }
+
+    .door-card.door-unlocked:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold-glow);
+      box-shadow: 0 18px 34px -10px rgba(0, 0, 0, 0.82), 0 0 28px rgba(243, 208, 120, 0.28);
+    }
+
+    /* Today's Pulse Glow */
+    .door-card.door-today {
+      border-color: var(--gold-glow);
+      animation: todayPulse 3s infinite ease-in-out;
+    }
+
+    @keyframes todayPulse {
+      0%, 100% { box-shadow: 0 12px 26px -8px rgba(0, 0, 0, 0.68), 0 0 16px rgba(243, 208, 120, 0.2); }
+      50% { box-shadow: 0 14px 30px -8px rgba(0, 0, 0, 0.75), 0 0 30px rgba(243, 208, 120, 0.42); }
+    }
+
+    /* Opened Parchment Door */
+    .door-card.door-opened {
+      background: linear-gradient(155deg, #fdf8f2, #f5eadb);
+      color: var(--ink-dark);
+      border-color: var(--gold-brushed);
+      box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.6), 0 0 18px rgba(212, 175, 55, 0.22);
+    }
+
+    .door-card.door-opened:hover {
+      transform: translateY(-4px);
+    }
+
+    /* Locked Future Door */
+    .door-card.door-locked {
+      opacity: 0.56;
+      background: linear-gradient(155deg, rgba(34, 11, 20, 0.78), rgba(18, 6, 12, 0.9));
+      border-color: rgba(212, 175, 55, 0.14);
+      cursor: not-allowed;
+    }
+
+    /* Gentle Shake for Locked Door Clicks */
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px) rotate(-1deg); }
+      40% { transform: translateX(6px) rotate(1deg); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .shake-card {
+      animation: gentleShake 0.42s ease-in-out;
+    }
+
+    /* Crimson Wax Seal */
+    .wax-seal {
+      background: radial-gradient(circle at 32% 28%, #b3273d, #8b1e2f 65%, #63121f);
+      border: 1.5px dashed rgba(243, 208, 120, 0.68);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.48), inset 0 1px 2px rgba(255, 255, 255, 0.28);
+    }
+
+    /* Ribbon Stitch Accent */
+    .ribbon-stitch {
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(212, 175, 55, 0.36),
+        rgba(212, 175, 55, 0.36) 4px,
+        transparent 4px,
+        transparent 8px
+      );
+    }
+
+    /* Smooth Letter Unfold */
+    @keyframes unfoldLetter {
+      0% { opacity: 0; transform: scale(0.92) translateY(18px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .letter-unfold {
+      animation: unfoldLetter 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Warm Parchment Paper */
+    .parchment-sheet {
+      background-color: #fdf8f2;
+      background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+
+    /* Sparkle / Heart Confetti Particles */
+    .celebration-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 60;
+      user-select: none;
+      animation: particleBurst 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes particleBurst {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 1; }
+      100% { transform: translate(var(--dx), var(--dy)) scale(0.2) rotate(var(--rot)); opacity: 0; }
+    }
+  </style>
+</head>
+<body class="relative antialiased selection:bg-[#8b1e2f] selection:text-[#fdf8f2]">
+
+  <!-- Falling Golden Snow & Stardust Background -->
+  <canvas id="stardust-canvas"></canvas>
+
+  <!-- Delicate Candlelit Fairy Lights -->
+  <div id="fairy-lights" class="fairy-strand relative z-10 flex justify-around items-start px-3 pt-2" aria-hidden="true"></div>
+
+  <!-- Main Content -->
+  <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-16">
+    <!-- Romantic Header -->
+    <header class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+      <div class="inline-flex items-center gap-2.5 px-4 py-1 rounded-full bg-[#38111d]/75 border border-[#d4af37]/35 text-[#f3d078] text-[11px] uppercase tracking-[0.22em] font-semibold mb-4">
+        <span>✦</span>
+        <span>For Jasmin • December 10 – 31, 2026</span>
+        <span>✦</span>
+      </div>
+
+      <h1 class="font-cinzel text-3xl sm:text-5xl md:text-[52px] font-bold tracking-tight text-[#fdf8f2] leading-tight">
+        22 Reasons I Love You, <span class="gold-foil">Jasmin</span>
+      </h1>
+
+      <p class="mt-2 font-cormorant italic text-2xl sm:text-3xl text-[#f3d078]/95">
+        A sealed love letter for every remaining day of the year
+      </p>
+
+      <p class="mt-3 text-sm sm:text-base text-[#fdf8f2]/80 max-w-lg mx-auto leading-relaxed">
+        Each day unlocks a new note written just for you, Jasmin—open today’s envelope to read another reason my heart belongs to you.
+      </p>
+
+      <!-- Progress Tracker -->
+      <div class="mt-6 inline-flex items-center gap-3 px-4 py-2 rounded-full bg-[#16060b]/85 border border-[#d4af37]/30 text-xs text-[#fdf8f2]/90 shadow-inner">
+        <span class="text-[#f3d078]">♥</span>
+        <span id="progress-label" class="font-medium">0 of 22 Reasons Opened</span>
+        <div class="w-24 h-1.5 bg-[#33101a] rounded-full overflow-hidden">
+          <div id="progress-fill" class="h-full bg-gradient-to-r from-[#d4af37] to-[#f3d078] transition-all duration-500" style="width: 0%"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 22-Door Grid -->
+    <section aria-label="22 Love Note Doors for Jasmin">
+      <div id="doors-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5 sm:gap-5">
+        <!-- Doors rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- Minimal Romantic Footer -->
+    <footer class="mt-14 pt-6 border-t border-[#d4af37]/20 text-center">
+      <p class="font-cormorant italic text-lg text-[#f3d078]/90">
+        Written with all my heart for Jasmin, forever yours
+      </p>
+    </footer>
+  </main>
+
+  <!-- Wax-Sealed Love Letter Modal -->
+  <div
+    id="letter-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="letter-unfold parchment-sheet relative w-full max-w-lg rounded-3xl text-[#251117] shadow-2xl border-2 border-[#d4af37] overflow-hidden">
+      <!-- Velvet Header with Crimson Wax Seal -->
+      <div class="bg-gradient-to-r from-[#240a12] via-[#451221] to-[#240a12] px-6 py-5 text-center relative border-b border-[#d4af37]/45">
+        <div class="inline-flex items-center justify-center w-12 h-12 rounded-full wax-seal text-[#f3d078] font-cinzel text-lg font-bold mb-1.5">
+          <span id="modal-reason-num">#1</span>
+        </div>
+        <p id="modal-date-subtitle" class="text-[11px] uppercase tracking-[0.22em] text-[#f3d078] font-semibold">
+          December 10, 2026 — Reason #1
+        </p>
+
+        <button
+          id="close-letter-x"
+          aria-label="Close letter"
+          class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-black/30 hover:bg-black/50 text-[#fdf8f2] flex items-center justify-center transition cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Love Note Body -->
+      <div class="px-6 py-7 sm:px-9 sm:py-8 text-center">
+        <p class="font-cormorant italic text-xl text-[#8b1e2f] mb-2">
+          My dearest Jasmin,
+        </p>
+
+        <h2 id="modal-reason-title" class="font-cinzel text-xl sm:text-2xl font-bold text-[#251117] leading-snug">
+          The Way You Light Up a Room
+        </h2>
+
+        <div class="w-20 h-px bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto my-4"></div>
+
+        <p id="modal-reason-body" class="font-cormorant text-xl sm:text-[22px] text-[#2e151d] leading-relaxed font-medium">
+          From the moment you walk into a room, Jasmin, everything feels warmer, lighter, and effortlessly better just because you are there.
+        </p>
+
+        <p class="mt-6 font-cormorant italic text-lg text-[#8b1e2f]">
+          — Forever yours
+        </p>
+
+        <!-- Modal Navigation -->
+        <div class="mt-7 pt-5 border-t border-[#d4af37]/30 flex items-center justify-between gap-3">
+          <button
+            id="close-letter-btn"
+            class="flex-1 py-2.5 px-4 rounded-xl bg-[#2b0d16] hover:bg-[#3f1320] text-[#f3d078] font-medium text-xs sm:text-sm tracking-wide shadow transition cursor-pointer"
+          >
+            Close Letter
+          </button>
+          <button
+            id="next-unlocked-btn"
+            class="flex-1 py-2.5 px-4 rounded-xl bg-[#f3e6d3] hover:bg-[#ead8be] text-[#251117] border border-[#d4af37]/50 font-semibold text-xs sm:text-sm transition cursor-pointer"
+          >
+            Next Unlocked →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Romantic Toast Notification for Locked Doors -->
+  <div
+    id="toast-banner"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 px-5 py-3 rounded-full bg-[#1a080d]/95 text-[#fdf8f2] border border-[#d4af37]/70 shadow-2xl text-xs sm:text-sm max-w-[92vw] text-center"
+  >
+    <span id="toast-text">Patience, my sweet Jasmin — this note unlocks soon ✨</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. ALL 22 REASONS I LOVE YOU, JASMIN (DEC 10 – DEC 31, 2026)
+    // =========================================================================
+    const REASONS = [
+      {
+        day: 10,
+        weekday: "Thu",
+        title: "The Way You Light Up a Room",
+        body: "From the moment you walk into a room, Jasmin, everything feels warmer, lighter, and effortlessly better just because you are there."
+      },
+      {
+        day: 11,
+        weekday: "Fri",
+        title: "Your Laugh",
+        body: "The sound of your genuine laugh is my favorite melody in the world, Jasmin, and making you smile is the easiest highlight of any day."
+      },
+      {
+        day: 12,
+        weekday: "Sat",
+        title: "How Safe It Feels With You",
+        body: "Being beside you feels like coming home after a long journey; with you, I never have to pretend to be anything other than myself."
+      },
+      {
+        day: 13,
+        weekday: "Sun",
+        title: "Your Kindness",
+        body: "I love how deeply and gently you care for the people around you, Jasmin, even in the smallest, quietest moments nobody else notices."
+      },
+      {
+        day: 14,
+        weekday: "Mon",
+        title: "The Way You Look at Me",
+        body: "Every time I catch you looking at me with that soft, knowing smile, my heart skips just like it did at the very beginning."
+      },
+      {
+        day: 15,
+        weekday: "Tue",
+        title: "Your Resilience",
+        body: "Even when life gets heavy or complicated, Jasmin, you carry yourself with a quiet grace and strength that amazes me every single day."
+      },
+      {
+        day: 16,
+        weekday: "Wed",
+        title: "Our Quiet Moments",
+        body: "I love that silence with you never feels empty; simply sitting beside you doing nothing at all is better than any grand adventure."
+      },
+      {
+        day: 17,
+        weekday: "Thu",
+        title: "Your Curiosity and Mind",
+        body: "Listening to the way you think, dream, and see the world makes me fall in love with your mind all over again, Jasmin."
+      },
+      {
+        day: 18,
+        weekday: "Fri",
+        title: "The Little Details You Remember",
+        body: "You remember the smallest things I mention in passing, proving every day how truly seen and cherished I am by you."
+      },
+      {
+        day: 19,
+        weekday: "Sat",
+        title: "Your Touch",
+        body: "Holding your hand or feeling your head rest on my shoulder instantly melts away every bit of stress I was carrying, Jasmin."
+      },
+      {
+        day: 20,
+        weekday: "Sun",
+        title: "Your Authenticity",
+        body: "You are so unapologetically yourself—honest, passionate, and real in a world where that is the rarest thing to find."
+      },
+      {
+        day: 21,
+        weekday: "Mon",
+        title: "How You Believe in Me",
+        body: "Your encouragement gives me courage I didn't know I had, Jasmin, and knowing you are in my corner makes anything feel possible."
+      },
+      {
+        day: 22,
+        weekday: "Tue",
+        title: "Your Playful Side",
+        body: "I adore the spontaneous, goofy moments with you when we can't stop laughing over inside jokes that nobody else would understand."
+      },
+      {
+        day: 23,
+        weekday: "Wed",
+        title: "Your Patience and Grace",
+        body: "You meet imperfect days with such warmth and understanding, Jasmin, turning ordinary moments into memories I want to keep forever."
+      },
+      {
+        day: 24,
+        weekday: "Thu",
+        title: "Every Ordinary Day With You",
+        body: "You somehow turn simple mornings, late-night talks, and everyday errands into my favorite parts of life."
+      },
+      {
+        day: 25,
+        weekday: "Fri",
+        title: "Your Heart",
+        body: "More than anything else, Jasmin, I love the sheer beauty of your heart—generous, tender, and full of a love I feel so lucky to receive."
+      },
+      {
+        day: 26,
+        weekday: "Sat",
+        title: "How You Inspire Me to Grow",
+        body: "Loving you makes me want to be a gentler, wiser, and better version of myself every single day."
+      },
+      {
+        day: 27,
+        weekday: "Sun",
+        title: "The Comfort of Your Voice",
+        body: "Hearing your voice at the end of a long day is the fastest way my whole world slows down and feels right again, Jasmin."
+      },
+      {
+        day: 28,
+        weekday: "Mon",
+        title: "Our Shared Memories",
+        body: "Looking back at everything we have shared so far fills me with gratitude for every step that brought us together."
+      },
+      {
+        day: 29,
+        weekday: "Tue",
+        title: "The Way You Love",
+        body: "You never love halfway, Jasmin; when you care, you give your whole soul, and being loved by you is the greatest gift of my life."
+      },
+      {
+        day: 30,
+        weekday: "Wed",
+        title: "Looking Forward to Tomorrow",
+        body: "With you, the future isn't something to worry about—it's a story I cannot wait to keep writing side by side."
+      },
+      {
+        day: 31,
+        weekday: "Thu",
+        title: "Simply Because You Are You",
+        body: "On the last day of the year and every day after, Jasmin, I love you not for just one reason, but for every single piece of who you are."
+      }
+    ];
+
+    // =========================================================================
+    // 2. STRICT DATE LOCKING & OPENED STATE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = '22_reasons_jasmin_opened_2026';
+    let openedDays = [];
+    let activeModalDay = null;
+
+    function loadOpenedDays() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            openedDays = parsed.filter(d => isDoorUnlocked(d));
+          }
+        }
+      } catch (e) {
+        openedDays = [];
+      }
+    }
+
+    function saveOpenedDays() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(openedDays));
+      } catch (e) {}
+    }
+
+    // Strict check against the real local device date
+    function isDoorUnlocked(dayNum) {
+      const now = new Date();
+      const year = now.getFullYear();
+      const month = now.getMonth(); // 11 = December
+      const date = now.getDate();
+
+      if (year > 2026) return true;
+      if (year === 2026 && month === 11 && date >= dayNum) return true;
+      return false;
+    }
+
+    function isTodayDoor(dayNum) {
+      const now = new Date();
+      return now.getFullYear() === 2026 && now.getMonth() === 11 && now.getDate() === dayNum;
+    }
+
+    // =========================================================================
+    // 3. RENDER PROGRESS & 22-DOOR GRID
+    // =========================================================================
+    function renderProgress() {
+      const count = openedDays.length;
+      document.getElementById('progress-label').textContent = `${count} of 22 Reasons Opened`;
+      document.getElementById('progress-fill').style.width = `${Math.round((count / 22) * 100)}%`;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('doors-grid');
+      grid.innerHTML = '';
+
+      REASONS.forEach((item, idx) => {
+        const reasonNum = idx + 1;
+        const unlocked = isDoorUnlocked(item.day);
+        const opened = unlocked && openedDays.includes(item.day);
+        const today = isTodayDoor(item.day);
+
+        const card = document.createElement('button');
+        card.type = 'button';
+
+        let stateClasses = 'door-locked';
+        if (opened) {
+          stateClasses = 'door-opened cursor-pointer';
+        } else if (unlocked) {
+          stateClasses = today ? 'door-unlocked door-today cursor-pointer' : 'door-unlocked cursor-pointer';
+        }
+
+        card.className = `door-card w-full rounded-2xl p-4 sm:p-5 text-left flex flex-col justify-between min-h-[156px] sm:min-h-[174px] focus:outline-none focus:ring-2 focus:ring-[#f3d078] ${stateClasses}`;
+
+        // Top-right status pill
+        let badgeHtml = '';
+        if (opened) {
+          badgeHtml = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full wax-seal text-[#f3d078] text-[10px] font-semibold uppercase tracking-wider">♥ Opened</span>`;
+        } else if (!unlocked) {
+          badgeHtml = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/45 text-[#fdf8f2]/70 text-[10px] font-medium">🔒 Locked</span>`;
+        } else if (today) {
+          badgeHtml = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#d4af37]/25 border border-[#f3d078]/75 text-[#f3d078] text-[10px] font-semibold">✦ Open Today</span>`;
+        } else {
+          badgeHtml = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#d4af37]/15 border border-[#d4af37]/40 text-[#f3d078] text-[10px] font-medium">Unseal ✦</span>`;
+        }
+
+        card.innerHTML = `
+          <div class="w-full flex items-center justify-between gap-1.5">
+            <span class="text-[11px] font-bold uppercase tracking-widest ${opened ? 'text-[#8b1e2f]' : 'text-[#d4af37]'}">
+              DEC ${item.day}
+            </span>
+            ${badgeHtml}
+          </div>
+
+          <div class="my-2.5">
+            <div class="font-cinzel text-xl sm:text-2xl font-bold leading-tight ${opened ? 'text-[#251117]' : 'text-[#fdf8f2]'}">
+              Reason #${reasonNum}
+            </div>
+            <p class="mt-1.5 text-xs sm:text-[13px] leading-snug line-clamp-2 ${
+              opened
+                ? 'font-cormorant italic text-base font-semibold text-[#4a1826]'
+                : unlocked
+                ? 'text-[#f3d078]/90'
+                : 'text-[#fdf8f2]/65'
+            }">
+              ${
+                opened
+                  ? `“${item.title}”`
+                  : unlocked
+                  ? 'Tap to unseal your love note...'
+                  : `Unlocks on December ${item.day}`
+              }
+            </p>
+          </div>
+
+          <div class="w-full pt-2">
+            <div class="w-full h-px ribbon-stitch mb-2"></div>
+            <div class="flex items-center justify-between text-[11px] ${opened ? 'text-[#8b1e2f] font-medium' : 'text-[#f3d078]/75'}">
+              <span>${item.weekday}, Dec ${item.day}</span>
+              <span>${opened ? '✉' : unlocked ? '🕯' : '❄'}</span>
+            </div>
+          </div>
+        `;
+
+        card.addEventListener('click', (e) => {
+          if (!unlocked) {
+            card.classList.remove('shake-card');
+            void card.offsetWidth; // restart CSS shake animation
+            card.classList.add('shake-card');
+            showToast(`Patience, my sweet Jasmin — this note unlocks on December ${item.day} ✨`);
+            return;
+          }
+          openLoveLetter(item.day, e.clientX, e.clientY);
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    // =========================================================================
+    // 4. LOVE LETTER MODAL & CELEBRATION PARTICLES
+    // =========================================================================
+    function openLoveLetter(dayNum, clickX, clickY) {
+      if (!isDoorUnlocked(dayNum)) return;
+
+      const idx = REASONS.findIndex(r => r.day === dayNum);
+      if (idx === -1) return;
+
+      const item = REASONS[idx];
+      const reasonNum = idx + 1;
+      activeModalDay = dayNum;
+
+      if (!openedDays.includes(dayNum)) {
+        openedDays.push(dayNum);
+        saveOpenedDays();
+        renderProgress();
+        renderGrid();
+      }
+
+      document.getElementById('modal-reason-num').textContent = `#${reasonNum}`;
+      document.getElementById('modal-date-subtitle').textContent = `December ${item.day}, 2026 — Reason #${reasonNum}`;
+      document.getElementById('modal-reason-title').textContent = item.title;
+      document.getElementById('modal-reason-body').textContent = item.body;
+
+      // Update "Next Unlocked" button state
+      const nextBtn = document.getElementById('next-unlocked-btn');
+      const nextItem = findNextUnlocked(dayNum);
+      if (nextItem) {
+        nextBtn.textContent = `Dec ${nextItem.day} →`;
+        nextBtn.disabled = false;
+        nextBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+      } else {
+        nextBtn.textContent = 'Come Back Tomorrow ♥';
+        nextBtn.disabled = true;
+        nextBtn.classList.add('opacity-40', 'cursor-not-allowed');
+      }
+
+      const modal = document.getElementById('letter-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      burstLoveParticles(
+        clickX || window.innerWidth / 2,
+        clickY || window.innerHeight / 2
+      );
+    }
+
+    function findNextUnlocked(currentDay) {
+      const currentIdx = REASONS.findIndex(r => r.day === currentDay);
+      for (let step = 1; step < REASONS.length; step++) {
+        const candidate = REASONS[(currentIdx + step) % REASONS.length];
+        if (isDoorUnlocked(candidate.day)) {
+          return candidate;
+        }
+      }
+      return null;
+    }
+
+    function closeLetterModal() {
+      const modal = document.getElementById('letter-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeModalDay = null;
+    }
+
+    function burstLoveParticles(originX, originY) {
+      const symbols = ['♥', '✦', '♥', '✨'];
+      const colors = ['#f3d078', '#d4af37', '#e0536b', '#fdf8f2'];
+
+      for (let i = 0; i < 20; i++) {
+        const el = document.createElement('span');
+        el.className = 'celebration-particle';
+        el.textContent = symbols[i % symbols.length];
+        const angle = (Math.PI * 2 * i) / 20 + (Math.random() - 0.5) * 0.3;
+        const dist = 48 + Math.random() * 85;
+        const rot = (Math.random() - 0.5) * 140;
+
+        el.style.left = `${originX}px`;
+        el.style.top = `${originY}px`;
+        el.style.fontSize = `${12 + Math.random() * 8}px`;
+        el.style.color = colors[i % colors.length];
+        el.style.setProperty('--dx', `${Math.cos(angle) * dist}px`);
+        el.style.setProperty('--dy', `${Math.sin(angle) * dist}px`);
+        el.style.setProperty('--rot', `${rot}deg`);
+
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 1050);
+      }
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      document.getElementById('toast-text').textContent = msg;
+      banner.classList.remove('hidden');
+      banner.classList.add('flex');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+        banner.classList.remove('flex');
+      }, 3400);
+    }
+
+    // =========================================================================
+    // 5. ATMOSPHERIC GOLDEN SNOW / STARDUST & FAIRY LIGHTS
+    // =========================================================================
+    function initFairyLights() {
+      const container = document.getElementById('fairy-lights');
+      const colors = ['#f3d078', '#f7a8b8', '#ffe49e', '#d4af37'];
+      const count = window.innerWidth < 640 ? 14 : 24;
+
+      for (let i = 0; i < count; i++) {
+        const bulb = document.createElement('div');
+        const c = colors[i % colors.length];
+        bulb.className = 'fairy-light';
+        bulb.style.backgroundColor = c;
+        bulb.style.boxShadow = `0 0 10px 2px ${c}`;
+        bulb.style.animationDelay = `${(i * 0.29) % 2.6}s`;
+        bulb.style.marginTop = `${Math.sin(i * 0.65) * 5 + 5}px`;
+        container.appendChild(bulb);
+      }
+    }
+
+    function initStardustCanvas() {
+      const canvas = document.getElementById('stardust-canvas');
+      const ctx = canvas.getContext('2d');
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      const flakes = Array.from({ length: 56 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 2.1 + 0.7,
+        vy: Math.random() * 0.6 + 0.18,
+        vx: Math.random() * 0.34 - 0.17,
+        gold: Math.random() > 0.45,
+        alpha: Math.random() * 0.5 + 0.18
+      }));
+
+      const stars = Array.from({ length: 32 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * (h * 0.65),
+        r: Math.random() * 1.3 + 0.4,
+        phase: Math.random() * Math.PI * 2,
+        speed: Math.random() * 0.02 + 0.008
+      }));
+
+      window.addEventListener('resize', () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      });
+
+      function animate() {
+        ctx.clearRect(0, 0, w, h);
+
+        stars.forEach(s => {
+          s.phase += s.speed;
+          const a = 0.2 + ((Math.sin(s.phase) + 1) / 2) * 0.55;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(243, 208, 120, ${a})`;
+          ctx.fill();
+        });
+
+        flakes.forEach(f => {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = f.gold
+            ? `rgba(243, 208, 120, ${f.alpha})`
+            : `rgba(253, 248, 242, ${f.alpha})`;
+          ctx.fill();
+
+          f.y += f.vy;
+          f.x += f.vx;
+          if (f.y > h) {
+            f.y = -4;
+            f.x = Math.random() * w;
+          }
+          if (f.x > w) f.x = 0;
+          if (f.x < 0) f.x = w;
+        });
+
+        requestAnimationFrame(animate);
+      }
+
+      animate();
+    }
+
+    // =========================================================================
+    // 6. INITIALIZATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      loadOpenedDays();
+      initFairyLights();
+      initStardustCanvas();
+      renderProgress();
+      renderGrid();
+
+      document.getElementById('close-letter-x').addEventListener('click', closeLetterModal);
+      document.getElementById('close-letter-btn').addEventListener('click', closeLetterModal);
+      document.getElementById('letter-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'letter-modal') closeLetterModal();
+      });
+
+      document.getElementById('next-unlocked-btn').addEventListener('click', () => {
+        if (activeModalDay !== null) {
+          const next = findNextUnlocked(activeModalDay);
+          if (next) openLoveLetter(next.day);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
